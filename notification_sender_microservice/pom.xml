@@ -7,10 +7,10 @@
         <artifactId>zaietsWebsite</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
-    <artifactId>notification_microservice</artifactId>
+    <artifactId>notification_sender_microservice</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>notification_microservice</name>
-    <description>notification_microservice</description>
+    <name>notification_sender_microservice</name>
+    <description>notification_sender_microservice</description>
 
     <properties>
         <java.version>21</java.version>
