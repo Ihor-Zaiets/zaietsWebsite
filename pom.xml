@@ -11,7 +11,7 @@
 
     <modules>
         <module>front_end</module>
-        <module>back_end</module>
+        <module>translation_microservice</module>
     </modules>
 
     <build>
