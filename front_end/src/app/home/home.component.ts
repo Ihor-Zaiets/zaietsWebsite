@@ -9,6 +9,7 @@ import {ButtonType} from "../shared/button/button.component";
 import {CommonModule} from "@angular/common";
 import {TranslationService} from "../services/translation.service";
 import {Language} from "../entities/Language";
+import {EmailFormComponent} from "./email-form/email-form.component";
 
 @Component({
   selector: 'app-home',
@@ -20,7 +21,8 @@ import {Language} from "../entities/Language";
     ContactComponent,
     ExperienceComponent,
     SkillsComponent,
-    LandingPageComponent
+    LandingPageComponent,
+    EmailFormComponent
   ],
   templateUrl: './home.component.html',
   styleUrl: './home.component.scss'
