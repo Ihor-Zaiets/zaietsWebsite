@@ -1,1 +1,15 @@
-<p>email-form works!</p>
+<h1>Email form</h1>
+
+<form id="emailForm">
+  <label for="to">Recipient email</label>
+  <input id="to" name="to" type="email" required />
+  <br>
+  <label for="subject">Subject</label>
+  <input id="subject" name="subject" type="text" required />
+  <br>
+  <label for="content">Message</label>
+  <textarea id="content" name="content" rows="6" required></textarea>
+  <br>
+  <button type="submit">Send</button>
+  <p id="status" aria-live="polite"></p>
+</form>
