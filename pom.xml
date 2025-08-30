@@ -12,6 +12,7 @@
     <modules>
         <module>front_end</module>
         <module>translation_microservice</module>
+        <module>notification_microservice</module>
     </modules>
 
     <build>
