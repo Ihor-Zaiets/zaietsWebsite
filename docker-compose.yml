@@ -1,22 +1,22 @@
 services:
-  database:
+  translation-database:
     image: postgres:15
     ports:
       - "5435:5432"
     volumes:
-      - database:/var/lib/postgresql/data
+      - translation-database:/var/lib/postgresql/data
     env_file:
-      - back_end/src/main/resources/secrets.properties
+      - translation_microservice/src/main/resources/secrets.properties
     restart: unless-stopped
 
-  backend:
+  translation-microservice:
     build:
-      context: ./back_end
+      context: ./translation_microservice
       dockerfile: Dockerfile
     ports:
       - "8080:8080"
     depends_on:
-      - database
+      - translation-database
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://database:5432/zaiets_website
     restart: unless-stopped
@@ -28,8 +28,8 @@ services:
     ports:
       - "4200:80"
     depends_on:
-      - backend
+      - translation-microservice
     restart: unless-stopped
 
 volumes:
-  database:
+  translation-database:
