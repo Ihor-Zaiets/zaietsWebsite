@@ -1,6 +1,6 @@
 package com.ihorzaiets.email_sender_microservice.service;
 
-import com.ihorzaiets.email_sender_microservice.entity.EmailEvent;
+import com.ihorzaiets.email_sender_microservice.model.EmailEvent;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.kafka.annotation.KafkaListener;

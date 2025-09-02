@@ -1,6 +1,6 @@
 package com.ihorzaiets.email_event_producer.module.EmailEventProducer;
 
-import com.ihorzaiets.email_event_producer.entity.EmailEvent;
+import com.ihorzaiets.email_event_producer.model.EmailEvent;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
