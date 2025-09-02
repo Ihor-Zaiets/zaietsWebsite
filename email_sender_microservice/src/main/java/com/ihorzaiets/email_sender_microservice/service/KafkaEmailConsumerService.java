@@ -1,4 +1,4 @@
-package com.ihorzaiets.notification_microservice.service;
+package com.ihorzaiets.email_sender_microservice.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.kafka.annotation.KafkaListener;
@@ -7,17 +7,17 @@ import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.stereotype.Service;
 
 @Service
-public class KafkaNotificationConsumerService {
+public class KafkaEmailConsumerService {
 
     @Autowired
     private JavaMailSender javaMailSender;
 
-    @KafkaListener(topics = "notification", groupId = "notifications")
-    public void consumeNotification(String message) {
+    @KafkaListener(topics = "email", groupId = "emails")
+    public void consumeEmail(String message) {
         SimpleMailMessage mailMessage = new SimpleMailMessage();
         mailMessage.setFrom("zaiets8202@gmail.com");
         mailMessage.setTo("ihor.zaiets.developer@gmail.com");
-        mailMessage.setSubject("Notification");
+        mailMessage.setSubject("Email");
         mailMessage.setText(message);
         javaMailSender.send(mailMessage);
         System.out.println(message);

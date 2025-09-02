@@ -19,7 +19,7 @@
     <modules>
         <module>front_end</module>
         <module>translation_microservice</module>
-        <module>notification_sender_microservice</module>
+        <module>email_sender_microservice</module>
     </modules>
 
     <build>
