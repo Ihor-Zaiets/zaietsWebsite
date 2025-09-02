@@ -4,8 +4,8 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ZaietsWebsiteApplication {
+public class TranslationMicroservice {
   public static void main(String[] args) {
-    SpringApplication.run(ZaietsWebsiteApplication.class, args);
+    SpringApplication.run(TranslationMicroservice.class, args);
   }
 }

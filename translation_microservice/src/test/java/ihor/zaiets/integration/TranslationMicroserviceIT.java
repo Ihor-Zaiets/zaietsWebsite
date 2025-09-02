@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-public class ZaietsWebsiteApplicationIT {
+public class TranslationMicroserviceIT {
 
     @Test
     void contextLoad() {
