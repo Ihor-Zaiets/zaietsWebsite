@@ -1,14 +1,14 @@
 <h1>Email form</h1>
 
-<form id="emailForm">
+<form id="emailForm" [formGroup]="emailForm" (ngSubmit)="createEmailEvent()">
   <label for="to">Recipient email</label>
-  <input id="to" name="to" type="email" required />
+  <input id="to" name="to" type="email" required formControlName="from-email"/>
   <br>
   <label for="subject">Subject</label>
-  <input id="subject" name="subject" type="text" required />
+  <input id="subject" name="subject" type="text" required formControlName="subject"/>
   <br>
   <label for="content">Message</label>
-  <textarea id="content" name="content" rows="6" required></textarea>
+  <textarea id="content" name="content" rows="6" required formControlName="body"></textarea>
   <br>
   <button type="submit">Send</button>
   <p id="status" aria-live="polite"></p>
