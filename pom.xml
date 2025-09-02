@@ -20,6 +20,7 @@
         <module>front_end</module>
         <module>translation_microservice</module>
         <module>email_sender_microservice</module>
+        <module>email_event_producer</module>
     </modules>
 
     <build>
