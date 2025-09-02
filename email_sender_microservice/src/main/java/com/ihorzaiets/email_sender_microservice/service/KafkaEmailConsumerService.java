@@ -22,7 +22,7 @@ public class KafkaEmailConsumerService {
         SimpleMailMessage mailMessage = new SimpleMailMessage();
         mailMessage.setTo(applicationEmail);
         mailMessage.setSubject(emailEvent.subject());
-        mailMessage.setText("Message from: " + emailEvent.email() + "\n\n" + emailEvent.body());
+        mailMessage.setText("Message from: " + emailEvent.from() + "\n\n" + emailEvent.body());
         javaMailSender.send(mailMessage);
         System.out.println(emailEvent);
     }
